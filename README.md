@@ -79,8 +79,8 @@ Para ejecutar el script de análisis e ingeniería de gráficos `analisis_titani
 
 ```bash
 pip install pandas matplotlib seaborn plotly
-
-### Ejecución
+```
+###  Ejecución
 Asegúrate de que la base de datos `titanic.db` se encuentra en la carpeta raíz del curso (`../titanic.db`) y ejecuta el script desde la carpeta del proyecto:
 
 ```bash
